@@ -70,7 +70,7 @@ function App() {
 
     try {
       const ym = `${dealYear}${dealMonth}`;
-      // Query through our local CORS-bypassing Vite proxy `/api-go`
+      // Query through our local CORS-bypassing Vite proxy `/api-go` (also mapped in vercel.json)
       const url = `/api-go/1613000/RTMSDataSvcAptTrade/getRTMSDataSvcAptTrade?serviceKey=${encodeURIComponent(API_KEY)}&LAWD_CD=${selectedSigunguCode}&DEAL_YMD=${ym}&_type=json&numOfRows=200`;
       
       const response = await fetch(url);

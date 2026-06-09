@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api-go/(.*)",
+      "destination": "https://apis.data.go.kr/$1"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
